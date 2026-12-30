@@ -10,11 +10,11 @@ Todo está en [la última versión](../../releases/latest).
 
 | Dónde | Archivo | Cómo |
 |---|---|---|
-| Windows | `Extraordinario-1.1-Windows.zip` | Descomprime la carpeta completa y abre `Extraordinario.exe`. Si Windows avisa que no conoce al autor: *Más información* → *Ejecutar de todas formas*. |
-| Android (celular y tableta) | `Extraordinario-1.1-Android.apk` | Ábrelo en el teléfono y deja que tu navegador instale apps. Pide Android 8 o más nuevo, con Vulkan. |
-| iPhone y iPad | `Extraordinario-1.1-iPhone.ipa` | Se instala desde una compu con [Sideloadly](https://sideloadly.io) y tu propio Apple ID. Los pasos están abajo. |
+| Windows | `Extraordinario-1.1.1-Windows.zip` | Descomprime la carpeta completa y abre `Extraordinario.exe`. Si Windows avisa que no conoce al autor: *Más información* → *Ejecutar de todas formas*. |
+| Android (celular y tableta) | `Extraordinario-1.1.1-Android.apk` | Ábrelo en el teléfono y deja que tu navegador instale apps. Pide Android 8 o más nuevo, con Vulkan. |
+| iPhone y iPad | `Extraordinario-1.1.1-iPhone.ipa` | Se instala desde una compu con [Sideloadly](https://sideloadly.io) y tu propio Apple ID. Los pasos están abajo. |
 
-Si ahí todavía no aparecen, los mismos archivos están en estas páginas, hasta abajo, donde dice **Artifacts**. Hay que entrar con una cuenta de GitHub, y se bajan dentro de un `.zip` que se descomprime: [Windows](https://github.com/herzyael18-collab/extraordinario/actions/runs/52770243997) · [Android](https://github.com/herzyael18-collab/extraordinario/actions/runs/52771575661) · [iPhone y iPad](https://github.com/herzyael18-collab/extraordinario/actions/runs/52774449745).
+Si ahí todavía no aparecen, los mismos archivos están en estas páginas, hasta abajo, donde dice **Artifacts**. Hay que entrar con una cuenta de GitHub, y se bajan dentro de un `.zip` que se descomprime: [Windows](https://github.com/herzyael18-collab/extraordinario/actions/runs/52799155484) · [Android](https://github.com/herzyael18-collab/extraordinario/actions/runs/52801676553) · [iPhone y iPad](https://github.com/herzyael18-collab/extraordinario/actions/runs/52803713259).
 
 ## Si ya lo tienes: cómo actualizar
 
