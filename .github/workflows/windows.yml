@@ -1,0 +1,18 @@
+name: Windows
+# Junta las partes del .zip que hay en esta rama y lo deja como archivo descargable de esta ejecución.
+on:
+  push:
+    branches: [windows]
+    paths: ["listo.txt"]
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency: { group: windows, cancel-in-progress: true }
+jobs:
+  armar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat partes/parte.* > juego.zip && sha256sum -c suma.txt && unzip -q juego.zip -d salida && ls salida/Extraordinario
+      - uses: actions/upload-artifact@v4
+        with: { name: "Extraordinario-Windows", path: salida, retention-days: 90, compression-level: 5 }
