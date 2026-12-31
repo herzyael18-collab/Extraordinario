@@ -1,0 +1,18 @@
+name: APK
+# Junta las partes del .apk que hay en esta rama y lo deja como archivo descargable de esta ejecución.
+on:
+  push:
+    branches: [apk]
+    paths: ["listo.txt"]
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency: { group: apk, cancel-in-progress: true }
+jobs:
+  armar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          N=Extraordinario-$(cat version.txt)-Android.apk; cat partes/parte.* > "$N" && sha256sum -c suma.txt
+      - uses: actions/upload-artifact@v4
+        with: { name: Extraordinario-Android, path: "*.apk", retention-days: 90, compression-level: 0 }
