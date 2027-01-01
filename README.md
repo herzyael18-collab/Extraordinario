@@ -2,19 +2,19 @@
 
 Juego cooperativo de supervivencia para 1 a 4 personas en una universidad que se quedó sin salida. De día se estudia, se junta y se construye; de noche vienen los reprobados.
 
-**Hecho por estudiantes. No tiene relación oficial con ninguna universidad.**
+**Es ficción. No tiene relación oficial con ninguna universidad.**
 
 ## Descargar
 
-Todo está en [la última versión](../../releases/latest).
+La versión 1.3 para Windows y Android está en **[la página del juego en Itch.io](https://herzyael.itch.io/extraordinario)**. Es gratis y no pide cuenta para bajarla.
 
 | Dónde | Archivo | Cómo |
 |---|---|---|
-| Windows | `Extraordinario-1.2.1-Windows.zip` | Descomprime la carpeta completa y abre `Extraordinario.exe`. Si Windows avisa que no conoce al autor: *Más información* → *Ejecutar de todas formas*. |
-| Android (celular y tableta) | `Extraordinario-1.2.1-Android.apk` | Ábrelo en el teléfono y deja que tu navegador instale apps. Pide Android 8 o más nuevo, con Vulkan. |
-| iPhone y iPad | `Extraordinario-1.2.1-iPhone.ipa` | Se instala desde una compu con [Sideloadly](https://sideloadly.io) y tu propio Apple ID. Los pasos están abajo. |
+| Windows | `Extraordinario-1.3-Windows.zip` | Descomprime la carpeta completa y abre `Extraordinario.exe`. Si Windows avisa que no conoce al autor: *Más información* → *Ejecutar de todas formas*. |
+| Android (celular y tableta) | `Extraordinario-1.3-Android.apk` | Ábrelo en el teléfono y deja que tu navegador instale apps. Pide Android 8 o más nuevo, con Vulkan. |
+| iPhone y iPad | `Extraordinario-1.3-iPhone.ipa` | Se instala desde una compu con [Sideloadly](https://sideloadly.io) y tu propio Apple ID. Los pasos están abajo. |
 
-Si ahí todavía no aparecen, los mismos archivos están en estas páginas, hasta abajo, donde dice **Artifacts**. Hay que entrar con una cuenta de GitHub, y se bajan dentro de un `.zip` que se descomprime: [Windows](https://github.com/herzyael18-collab/extraordinario/actions/runs/52886575004) · [Android](https://github.com/herzyael18-collab/extraordinario/actions/runs/52988541713) · [iPhone y iPad](https://github.com/herzyael18-collab/extraordinario/actions/runs/52890098360).
+El de iPhone y iPad se baja de [esta página](https://github.com/herzyael18-collab/extraordinario/actions/runs/53043266535), hasta abajo, donde dice **Artifacts**. Hay que entrar con una cuenta de GitHub, y viene dentro de un `.zip` que se descomprime.
 
 ## Si ya lo tienes: cómo actualizar
 
@@ -32,7 +32,7 @@ Para jugar juntos todos necesitan la misma versión. El menú avisa cuando sale 
 2. Los demás van a *Unirme a un amigo* y lo escriben. Da igual si unos están en compu y otros en celular, o si cada quien está en su casa.
 3. Sin internet pero en el mismo Wi-Fi también se puede: escriban la dirección que sale abajo del código.
 
-No hay que hacer cuenta: cada aparato guarda la suya.
+Para jugar juntos no hace falta cuenta. Si haces la tuya, sigues tus mundos en otro aparato.
 
 ## En el celular
 
@@ -52,4 +52,4 @@ Con un Apple ID gratis la app dura 7 días; después se vuelve a instalar igual 
 
 ## Qué guarda y qué manda
 
-Tu personaje y tus mundos se quedan en tu aparato. Al jugar por código, la conexión pasa por el servicio Relay de Unity, que sólo ve un jugador anónimo. Al abrir el menú, el juego lee de aquí el número de la última versión; no manda nada.
+Sin cuenta, tu personaje y tus mundos se quedan en tu aparato. Si haces tu cuenta, también se guardan en la nube de Unity; el juego no ve tu contraseña, y en *Mi cuenta* puedes borrar lo de la nube cuando quieras. Al jugar por código, la conexión pasa por el servicio Relay de Unity. Al abrir el menú, el juego lee de aquí el número de la última versión. El aviso de privacidad completo está en *Créditos y avisos*, dentro del juego.
